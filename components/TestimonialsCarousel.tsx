@@ -42,7 +42,7 @@ export function TestimonialsCarousel() {
   }, [emblaApi, onSelect]);
 
   return (
-    <div className="rounded-2xl border border-zinc-200 bg-white p-6">
+    <div className="rounded-2xl border border-zinc-200 bg-white/95 p-6 backdrop-blur">
       <div className="mb-4 flex items-center justify-between gap-4">
         <div className="text-sm font-semibold text-zinc-900">Testimonios</div>
         <div className="flex items-center gap-2">

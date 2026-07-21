@@ -34,3 +34,20 @@ body {
 .container-page {
   @apply mx-auto w-full max-w-6xl px-4;
 }
+
+.hero-overlay {
+  background: linear-gradient(
+    115deg,
+    rgba(9, 9, 11, 0.92) 0%,
+    rgba(9, 9, 11, 0.78) 45%,
+    rgba(9, 9, 11, 0.45) 100%
+  );
+}
+
+.image-card {
+  @apply overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm;
+}
+
+.image-card-media {
+  @apply relative h-44 w-full overflow-hidden md:h-48;
+}
